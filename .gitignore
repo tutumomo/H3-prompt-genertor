@@ -1,0 +1,12 @@
+# Embedded Python runtime & installed packages (too large for Git)
+python/
+
+# GGUF model weights
+models/*.gguf
+models/*.bin
+models/*.safetensors
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.log
